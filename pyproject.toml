@@ -1,0 +1,21 @@
+[project]
+name = "travel-time-reliability-benchmark"
+version = "1.0.0"
+description = "Comparative Python benchmarking framework for statistical vs. deep learning travel time reliability prediction in Intelligent Transportation Systems."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+keywords = [
+  "intelligent-transportation-systems",
+  "travel-time-reliability",
+  "time-series",
+  "deep-learning",
+  "transformer",
+  "gnn",
+  "arima",
+]
+
+[project.urls]
+Homepage = "https://github.com/whitey111-stack/research-"
+Repository = "https://github.com/whitey111-stack/research-"
+Issues = "https://github.com/whitey111-stack/research-/issues"

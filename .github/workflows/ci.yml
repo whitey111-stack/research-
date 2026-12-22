@@ -10,8 +10,8 @@ permissions:
   contents: read
 
 jobs:
-  syntax-check:
-    name: Python Syntax Validation
+  verify:
+    name: Python Syntax & Structural Verification
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -24,3 +24,6 @@ jobs:
 
       - name: Compile Python modules
         run: python -m py_compile travel_time_reliability.py
+
+      - name: Run structural test suite
+        run: python -m unittest discover -s tests -v
