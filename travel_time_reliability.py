@@ -4,9 +4,9 @@
 # against statistical methods for travel time reliability prediction in intelligent 
 # transportation systems.
 #
-# Author: [Your Name]
-# Institution: [Your Institution]
-# Date: [Current Date]
+# Author: whitey111-stack
+# Repository: https://github.com/whitey111-stack/research-
+# License: Apache-2.0
 
 import os
 import sys
